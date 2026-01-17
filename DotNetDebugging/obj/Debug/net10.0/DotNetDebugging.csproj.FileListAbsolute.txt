@@ -1,0 +1,14 @@
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\bin\Debug\net10.0\DotNetDebugging.exe
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\bin\Debug\net10.0\DotNetDebugging.deps.json
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\bin\Debug\net10.0\DotNetDebugging.runtimeconfig.json
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\bin\Debug\net10.0\DotNetDebugging.dll
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\bin\Debug\net10.0\DotNetDebugging.pdb
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.GeneratedMSBuildEditorConfig.editorconfig
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.AssemblyInfoInputs.cache
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.AssemblyInfo.cs
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.csproj.CoreCompileInputs.cache
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.dll
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\obj\Debug\net10.0\refint\DotNetDebugging.dll
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.pdb
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.genruntimeconfig.cache
+E:\Samuel Escuela P3\cse325-hw\DotNetDebugging\obj\Debug\net10.0\ref\DotNetDebugging.dll
